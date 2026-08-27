@@ -23,8 +23,6 @@ A fully responsive, performance-optimized website designed and developed for a r
 
 ## 📸 Interface Previews
 
-_(Instructions: Add a few high-quality screenshots of the live site here to give recruiters a visual overview directly from the repository)._
-
 ### Homepage Preview
 
 ![Homepage](./screenshot-home.png)
